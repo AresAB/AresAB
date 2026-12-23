@@ -3,7 +3,7 @@
 Graphics programming is pretty fun (when it works).
 
 ## My Games
-[My Itch](https://itch.io/profile/acidicblade)
+[My Itch](https://itch.io/profile/acidicblade) - Where I post all of my games
 
 ## Favorite Projects
 
